@@ -1,0 +1,6 @@
+{
+  "name": "Shinerva",
+  "description": "Southeast Asia’s Emotional AI Voice Studio. Generate expressive, human-like AI voiceovers in Indonesian, Melayu, and English. Built for modern storytellers and Southeast Asian creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["text-to-speech", "ai-assistant", "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
